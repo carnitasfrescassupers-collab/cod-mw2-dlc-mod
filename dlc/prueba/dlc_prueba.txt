@@ -1,0 +1,1 @@
+Si lees esto en la carpeta de tu mod, la descarga de DLC funciona.
