@@ -1,1 +1,5 @@
+# prueba|DLC de prueba|Comprueba que la descarga funciona
 prueba|dlc_prueba.txt
+# in_extra|Cod MW2 In Extra Content|Modos y poderes nuevos
+in_extra|scripts/mp/in_extra.gsc
+
