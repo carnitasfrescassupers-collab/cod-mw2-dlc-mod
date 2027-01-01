@@ -1,1 +1,2 @@
-Si lees esto en la carpeta de tu mod, la descarga de DLC funciona.
+Si lees esto en la carpeta de tu mod, la descarga de DLC funciona. 
+esto es para probar de que si descarga bien LOL
