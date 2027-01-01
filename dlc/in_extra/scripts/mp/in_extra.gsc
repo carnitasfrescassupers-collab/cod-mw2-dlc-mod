@@ -1,5 +1,5 @@
 // DLC: Cod MW2 In Extra Content
-// En partida (solo el host): tecla 0 = abrir y bajar por el menu, F = elegir.
+// En partida (solo el host): tecla n = abrir y bajar por el menu, F = elegir.
 #include maps\mp\_utility;
 #include common_scripts\utility;
 #include maps\mp\gametypes\_hud_util;
